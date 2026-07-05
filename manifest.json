@@ -1,0 +1,24 @@
+{
+   "action": {
+      "default_icon": {
+         "20": "icons/logo-20.png",
+         "40": "icons/logo-40.png"
+      },
+      "default_popup": "index.html"
+   },
+   "author": "Sonjj",
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_security_policy": {
+      "object-src": "self",
+      "script-src": "self"
+   },
+   "description": "Instantly create a temporary email address to protect you from spam, phishing and malware. No commitments and no risks.",
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAgBZJZmPwQcr5hKpCIrrkb/SPPsxABS9WlCF1C8xTOEbXmRP72zYa4rnDT1Sz5w9U1yHy6B9qX1+UEWG92ptwctS+Tn/y0A/BrLjpHdx/bc0NthEVhc900gVAW4vJVtpyEdmbO7Xebadhr6mu2PzxDOOyRXbSYBkHhGeWf5/sFl/m5yBytdSJ4jgYVgNk/e6cEZBmTBtEWJuqeQD42mvL+1/wSYgqIfFMwKeZNnsxZpvvv1f9gJC7L2MGeqZD9Uat470OrI4Qj2rlIU9qipWQtOu/m1aO4FqYHugOpvLbV7xFt9IxEo/SrLxgo6d8/Cq6S2vdgbSImYg6/vLiMDhDAwIDAQAB",
+   "manifest_version": 3,
+   "name": "Temp Mail by Smailpro",
+   "permissions": [  ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.1"
+}
